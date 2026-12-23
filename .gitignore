@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
+*.log
+.DS_Store
+dataset/raw/
+dataset/processed/
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Project backups and checkpoints
+checkpoints/
+*.zip
+
+# Dataset-derived files and trained models
+models/
+reports/
+dataset/
+
+# Notebook outputs
+notebooks/
+
+# Temporary files
+app/New Text Document.txt
